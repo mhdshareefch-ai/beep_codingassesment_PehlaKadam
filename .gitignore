@@ -1,0 +1,12 @@
+frontend/node_modules/
+dashboard-preview.png
+.env
+.env.*
+.venv/
+.pytest_cache/
+**/__pycache__/
+*.py[cod]
+venv/
+*.log
+*.tmp
+*.tsbuildinfo
