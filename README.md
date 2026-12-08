@@ -43,8 +43,8 @@ The Python entry point is `search(jobs, city=None, role_contains=None, fresher_o
 
 ## Tests and limitations
 
-Run `python -m pytest -q`. The latest verified result is **38 passed**. The original tests are preserved.
+Run `python -m pytest -q`. **38 tests passed** in local verification. The original tests are preserved.
 
-Experience parsing assumes integer years and dates use `YYYY-MM-DD`. Dataset updates require a restart. Listings are fictional. Hosted deployment and employer hidden tests remain unverified.
+Experience parsing assumes integer years and dates use `YYYY-MM-DD`. Dataset updates require a restart. Listings are fictional. Hosted deployment and employer hidden tests have not been verified.
 
 See [NOTES.md](NOTES.md) for assessment notes and [AI_PROMPTS.md](AI_PROMPTS.md) for AI disclosure.
