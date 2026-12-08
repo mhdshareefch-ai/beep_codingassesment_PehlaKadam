@@ -48,3 +48,11 @@ Run `python -m pytest -q`. **38 tests passed** in local verification. The origin
 Experience parsing assumes integer years and dates use `YYYY-MM-DD`. Dataset updates require a restart. Listings are fictional. Hosted deployment and employer hidden tests have not been verified.
 
 See [NOTES.md](NOTES.md) for assessment notes and [AI_PROMPTS.md](AI_PROMPTS.md) for AI disclosure.
+
+## Vercel
+
+The root configuration defines the FastAPI service `app` and Vite service `frontend`. API and documentation paths route to `app`; other paths route to `frontend`. The browser calls the public `/jobs` route on the same domain. There are no internal service calls or binding variables.
+
+Vercel builds the frontend independently with `npm run build -- --mode vercel`, producing `frontend/dist/` with root-relative assets. The standard `npm run build` still generates `static/` for local FastAPI serving.
+
+Use the repository root when importing the project. Test all services locally with `vercel dev --local`. Verify `/`, `/jobs?city=Pune&q=analyst` and `/docs` after deployment.
